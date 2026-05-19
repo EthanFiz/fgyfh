@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thomas Nilo Gunawan - Portfolio</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="8" fill="#eef2fb"/>
+            <path d="M26.5 12L13.5 28" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+            <path d="M13.5 12L26.5 28" stroke="#2b3bb5" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#services">Nilai</a></li>
+          <li><a href="#portfolio">Project</a></li>
+        </ul>
+        <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="pattern-dots"></div>
+    <div class="pattern-dots-2"></div>
+    <div class="pattern-circle"></div>
+    
+    <div class="container">
+      <div class="hero-content">
+        <p class="hero-greeting">Hi I am</p>
+        <h1 class="hero-title">Thomas Nilo <span>Gunawan</span></h1>
+        <p class="hero-desc">
+          Siswa Kolese Kanisius Jakarta, Kelas XI-A4. Saya memiliki hobi nyanyi & main game, serta bercita-cita menjadi seorang <strong>Zoologist</strong>.
+        </p>
+        <div class="hero-buttons">
+          <a href="#about" class="btn btn-primary">About Me</a>
+          <a href="#portfolio" class="btn btn-outline">My Portfolio</a>
+        </div>
+      </div>
+      
+      <div class="hero-image-wrapper">
+        <div class="hero-image-container">
+          <img src="profil.jpeg" alt="Thomas Nilo Gunawan" class="hero-image">
+        </div>
+        
+        <div class="hero-badge">
+          <div style="background: #eee; width:30px; height:30px; border-radius:50%; display:flex; align-items:center; justify-content:center; overflow:hidden;">
+             <img src="profil.jpeg" alt="Reviewer" style="width:100%; height:100%; object-fit:cover;">
+          </div>
+          <div>
+            <div class="stars">★★★★★</div>
+            <div class="hero-badge-text">Future Zoologist</div>
+          </div>
+        </div>
+        
+        <div class="hero-socials">
+          <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-telegram-plane"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-image">
+        <div class="about-deco-circle"></div>
+        <div class="about-deco-circle-2"></div>
+        <img src="profil.jpeg" alt="Thomas Nilo Gunawan">
+      </div>
+      
+      <div class="about-content">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">
+          Saya adalah siswa kelas XI dari Kolese Kanisius yang memiliki minat untuk menjadi seorang zoologist. 
+          Selama semester ini, saya telah mempelajari berbagai komponen seperti HTML, CSS, dan Javascript untuk membuat berbagai website interaktif.
+        </p>
+        
+        <div class="info-wrapper" style="margin-top: 30px;">
+          <ul style="list-style: none; padding: 0;">
+            <li style="margin-bottom: 15px; font-size: 16px; display: flex; border-bottom: 1px solid var(--border-color); padding-bottom: 10px;">
+              <strong style="width: 120px; color: var(--text-main);">Kelas</strong>
+              <span style="color: var(--text-muted);">: XI-A4</span>
+            </li>
+            <li style="margin-bottom: 15px; font-size: 16px; display: flex; border-bottom: 1px solid var(--border-color); padding-bottom: 10px;">
+              <strong style="width: 120px; color: var(--text-main);">Sekolah</strong>
+              <span style="color: var(--text-muted);">: Kolese Kanisius Jakarta</span>
+            </li>
+            <li style="margin-bottom: 15px; font-size: 16px; display: flex; border-bottom: 1px solid var(--border-color); padding-bottom: 10px;">
+              <strong style="width: 120px; color: var(--text-main);">Hobi</strong>
+              <span style="color: var(--text-muted);">: Nyanyi & main game</span>
+            </li>
+            <li style="margin-bottom: 15px; font-size: 16px; display: flex; border-bottom: 1px solid var(--border-color); padding-bottom: 10px;">
+              <strong style="width: 120px; color: var(--text-main);">Cita-cita</strong>
+              <span style="color: var(--text-muted);">: Zoologist</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services / Nilai Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section-title">Nilai Ulangan Semester</h2>
+      <p class="section-subtitle">Rekapitulasi pencapaian tugas dan ujian selama pembelajaran semester ini.</p>
+      
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon" style="background-color: rgba(43, 59, 181, 0.1);">
+            85
+          </div>
+          <h3 class="service-title">Tugas 1</h3>
+          <p class="service-desc">Pemahaman dasar mengenai struktur web.</p>
+        </div>
+        
+        <div class="service-card active">
+          <div class="service-icon" style="background-color: rgba(43, 59, 181, 0.1);">
+            100
+          </div>
+          <h3 class="service-title">Tugas 2</h3>
+          <p class="service-desc">Eksplorasi lanjutan dengan CSS dan desain layout responsif.</p>
+        </div>
+        
+        <div class="service-card">
+          <div class="service-icon" style="background-color: rgba(43, 59, 181, 0.1);">
+            75
+          </div>
+          <h3 class="service-title">Ulangan Harian 1</h3>
+          <p class="service-desc">Evaluasi pemahaman teori dan praktik dasar pemrograman web.</p>
+        </div>
+        
+        <div class="service-card">
+          <div class="service-icon" style="background-color: rgba(43, 59, 181, 0.1);">
+            95
+          </div>
+          <h3 class="service-title">Mini Project</h3>
+          <p class="service-desc">Implementasi penuh menggabungkan HTML, CSS, dan logika JavaScript interaktif.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <h2 class="section-title">My Projects</h2>
+      <p class="section-subtitle">Beberapa hasil karya pembuatan website interaktif selama proses belajar di kelas.</p>
+      
+      <div class="portfolio-filters">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Web Design</button>
+        <button class="filter-btn">UI/UX</button>
+      </div>
+      
+      <div class="portfolio-grid">
+        <div class="portfolio-item" onclick="window.location.href='proyek 1/proyek1.html'" style="cursor:pointer;">
+          <img src="proyek 1/proyek1A.png" alt="Project 1" class="portfolio-img" onerror="this.src='https://via.placeholder.com/400x300?text=Proyek+1'">
+          <div class="portfolio-content">
+            <span class="portfolio-tag">Design</span>
+            <h3 class="portfolio-title">Website Profil Biodata</h3>
+          </div>
+        </div>
+        
+        <div class="portfolio-item" onclick="window.location.href='proyek 2/proyek2.html'" style="cursor:pointer;">
+          <img src="proyek 2/proyek2A.png" alt="Project 2" class="portfolio-img" onerror="this.src='https://via.placeholder.com/400x300?text=Proyek+2'">
+          <div class="portfolio-content">
+            <span class="portfolio-tag">Design</span>
+            <h3 class="portfolio-title">Website Promosi Wisata</h3>
+          </div>
+        </div>
+        
+        <div class="portfolio-item" onclick="window.location.href='proyek 3/proyek3.html'" style="cursor:pointer;">
+          <img src="proyek 3/proyek3A.png" alt="Project 3" class="portfolio-img" onerror="this.src='https://via.placeholder.com/400x300?text=Proyek+3'">
+          <div class="portfolio-content">
+            <span class="portfolio-tag">Design</span>
+            <h3 class="portfolio-title">Portal Nusantara Kuliner</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Thomas Nilo Gunawan. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const navLinks = document.querySelector('.nav-links');
+    mobileMenuBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
